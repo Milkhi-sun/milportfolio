@@ -199,10 +199,23 @@ header.scrolled {
 
 .hero-btns {
     margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
 }
 
-.hero-btns .btn {
-    margin: 0 10px;
+@media (max-width: 768px) {
+    .hero-btns {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-btns .btn {
+        width: 80%;
+        max-width: 300px;
+        margin: 0;
+        text-align: center;
+    }
 }
 
 /* About Section */
